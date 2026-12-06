@@ -450,6 +450,7 @@
 "hf-model:KRAFTON/Raon-1-mini": "2026-11-26",
 "hf-model:KRAFTON/Raon-1-mini-preview": "2026-10-23",
 "hf-model:KRAFTON/Raon-1-nano": "2026-11-13",
+"hf-model:LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA": "2026-12-07",
 "hf-model:LiquidAI/LFM2.5-24B-A2B": "2026-10-23",
 "hf-model:LiquidAI/LFM3-1.7B": "2026-10-28",
 "hf-model:LiquidAI/LFM3-1.7B-Base": "2026-10-30",
