@@ -1,0 +1,2909 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2026-12-31T22:21:31+00:00",
+ "fetched": 166,
+ "errors": {},
+ "items": [
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.48821",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "published": "2026-12-30T00:00:00.000Z",
+   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+   "authors": [
+    "Yuhan Guo",
+    "Pengfei Wang",
+    "Qiankun Shi",
+    "Feng Ji",
+    "Wang Qi",
+    "Yidong He",
+    "Sicong Xie",
+    "Guannan Zhang",
+    "Xin Jin",
+    "Wenjun Zeng"
+   ],
+   "signals": {
+    "upvotes": 48.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [
+     "Accio-Lab/SkyCUA-27B"
+    ],
+    "datasets": [
+     "Accio-Lab/SkyCUA-Data"
+    ]
+   },
+   "tags": [
+    "cs.CL"
+   ],
+   "score": 15.992,
+   "claims": [
+    {
+     "kind": "hf_dataset",
+     "statement": "공개 데이터셋 Accio-Lab/SkyCUA-Data가 실제로 존재하고 접근 가능",
+     "params": {
+      "repo": "Accio-Lab/SkyCUA-Data"
+     },
+     "quote": null,
+     "id": "8994234a38bf"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_dataset",
+      "statement": "공개 데이터셋 Accio-Lab/SkyCUA-Data가 실제로 존재하고 접근 가능",
+      "params": {
+       "repo": "Accio-Lab/SkyCUA-Data"
+      },
+      "quote": null,
+      "id": "8994234a38bf"
+     },
+     "verdict": "inconclusive",
+     "tier": "source",
+     "method": "hf_dataset",
+     "summary": "저장소는 존재하나 데이터셋 뷰어 크기 정보 없음",
+     "evidence": [
+      {
+       "description": "데이터셋 저장소 메타데이터",
+       "url": "https://huggingface.co/datasets/Accio-Lab/SkyCUA-Data",
+       "revision": "947aec8c8a281b99d400b338896d17f8aff143b2",
+       "retrieved_at": "2026-12-31T22:21:09+00:00",
+       "data": {
+        "gated": false,
+        "license": "apache-2.0",
+        "downloads": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.48633",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "published": "2026-12-30T00:00:00.000Z",
+   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with reinforcement learning and use prefix trees to assign credit to individual turns. One harness drives data collection, training, and evaluation through the same interaction loop. Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents. On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%), and on Windows it reaches 67.5% on Windows Agent Arena, remaining competitive with open-source models an order of magnitude larger.",
+   "authors": [
+    "Zhixiang Wei",
+    "Yongxiang Hua",
+    "Yunhang Shen",
+    "Zhangquan Chen",
+    "Mingkong Tang",
+    "Haodong Lin",
+    "Zewen Ding",
+    "Zhouyang Jiang",
+    "Kai Wang",
+    "Deqiang Jiang",
+    "Yinsong Liu",
+    "Xin Li",
+    "Haoyu Cao",
+    "Zhengye Zhang",
+    "Shizhuo Hou",
+    "Cankun Guo",
+    "Jinliang Zeng",
+    "Hongze Shen",
+    "Xinghua Jiang",
+    "Shuangyin Liu",
+    "Kun Yin",
+    "Ke Li",
+    "Di Yin",
+    "Qianyu Li",
+    "Zhongpeng Cai",
+    "Bing Liu",
+    "Yunfei Wu",
+    "Xiaotian Li",
+    "Yanqiu Qu",
+    "Peng Li",
+    "Yi Zhang",
+    "Zhaoxu Zhong",
+    "Shunxing Zhong",
+    "Kaijing Chen",
+    "Huijun Cheng"
+   ],
+   "signals": {
+    "upvotes": 42.0,
+    "comments": 3.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "score": 15.938,
+   "claims": [
+    {
+     "kind": "benchmark_score",
+     "statement": "MacAgentBench에서 75.0%",
+     "params": {
+      "benchmark": "MacAgentBench",
+      "value": 75.0
+     },
+     "quote": "models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacAre",
+     "id": "e26a41919475"
+    },
+    {
+     "kind": "benchmark_score",
+     "statement": "MacArena에서 89.6%",
+     "params": {
+      "benchmark": "MacArena",
+      "value": 89.6
+     },
+     "quote": "th scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it reco",
+     "id": "69c31c889ae6"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "benchmark_score",
+      "statement": "MacAgentBench에서 75.0%",
+      "params": {
+       "benchmark": "MacAgentBench",
+       "value": 75.0
+      },
+      "quote": "models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacAre",
+      "id": "e26a41919475"
+     },
+     "verdict": "unverifiable",
+     "tier": "reported",
+     "method": "none",
+     "summary": "'benchmark_score' 종류의 검증기가 없음 — 자기보고 수치로 취급",
+     "evidence": []
+    },
+    {
+     "claim": {
+      "kind": "benchmark_score",
+      "statement": "MacArena에서 89.6%",
+      "params": {
+       "benchmark": "MacArena",
+       "value": 89.6
+      },
+      "quote": "th scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it reco",
+      "id": "69c31c889ae6"
+     },
+     "verdict": "unverifiable",
+     "tier": "reported",
+     "method": "none",
+     "summary": "'benchmark_score' 종류의 검증기가 없음 — 자기보고 수치로 취급",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.47164",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://huggingface.co/papers/2612.47164",
+   "published": "2026-12-29T00:00:00.000Z",
+   "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+   "authors": [
+    "Suhwan Choi",
+    "Jaeyoon Jung",
+    "Seonghu Jeon",
+    "Woojin Cheong",
+    "MinSeo Kim",
+    "Tongmin Kim",
+    "Jin Hyeon Kim",
+    "Junsu Kim",
+    "Kyochul Jang",
+    "Junhyeok Choi",
+    "Hyunkoo Lee",
+    "Seungryong Kim",
+    "Youngjae Yu",
+    "Sunghwan Hong",
+    "Yunsung Lee"
+   ],
+   "signals": {
+    "upvotes": 107.0,
+    "comments": 2.0
+   },
+   "artifacts": {
+    "models": [
+     "worv-ai/WoRV-0-9B",
+     "worv-ai/WoRV-0-9B-Base"
+    ],
+    "datasets": [
+     "worv-ai/WoRV-0-LIBERO",
+     "worv-ai/WoRV-0-RoboMME"
+    ]
+   },
+   "tags": [
+    "vision-language models",
+    "robot control VLMs",
+    "open-weight VLMs",
+    "zero-shot success",
+    "Adaptive Keypose",
+    "text-based action representation",
+    "data engine",
+    "supervised robot training"
+   ],
+   "score": 15.194,
+   "claims": [
+    {
+     "kind": "hf_dataset",
+     "statement": "공개 데이터셋 worv-ai/WoRV-0-LIBERO가 실제로 존재하고 접근 가능",
+     "params": {
+      "repo": "worv-ai/WoRV-0-LIBERO"
+     },
+     "quote": null,
+     "id": "5dd7d4228e7d"
+    },
+    {
+     "kind": "hf_dataset",
+     "statement": "공개 데이터셋 worv-ai/WoRV-0-RoboMME가 실제로 존재하고 접근 가능",
+     "params": {
+      "repo": "worv-ai/WoRV-0-RoboMME"
+     },
+     "quote": null,
+     "id": "bfc01d8d5b5c"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_dataset",
+      "statement": "공개 데이터셋 worv-ai/WoRV-0-LIBERO가 실제로 존재하고 접근 가능",
+      "params": {
+       "repo": "worv-ai/WoRV-0-LIBERO"
+      },
+      "quote": null,
+      "id": "5dd7d4228e7d"
+     },
+     "verdict": "verified",
+     "tier": "source",
+     "method": "hf_dataset",
+     "summary": "데이터셋이 실제로 존재하고 접근 가능",
+     "evidence": [
+      {
+       "description": "데이터셋 저장소 메타데이터",
+       "url": "https://huggingface.co/datasets/worv-ai/WoRV-0-LIBERO",
+       "revision": "435f694c88af8e9209d4d764fc3267f104a4b08d",
+       "retrieved_at": "2026-12-31T22:21:09+00:00",
+       "data": {
+        "gated": false,
+        "license": "apache-2.0",
+        "downloads": 0
+       }
+      },
+      {
+       "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+       "url": "https://datasets-server.huggingface.co/size?dataset=worv-ai/WoRV-0-LIBERO",
+       "revision": "435f694c88af8e9209d4d764fc3267f104a4b08d",
+       "retrieved_at": null,
+       "data": {
+        "num_rows": 8963,
+        "num_bytes_memory": 64790176,
+        "num_bytes_parquet_files": 17384477,
+        "partial": false
+       }
+      }
+     ]
+    },
+    {
+     "claim": {
+      "kind": "hf_dataset",
+      "statement": "공개 데이터셋 worv-ai/WoRV-0-RoboMME가 실제로 존재하고 접근 가능",
+      "params": {
+       "repo": "worv-ai/WoRV-0-RoboMME"
+      },
+      "quote": null,
+      "id": "bfc01d8d5b5c"
+     },
+     "verdict": "verified",
+     "tier": "source",
+     "method": "hf_dataset",
+     "summary": "데이터셋이 실제로 존재하고 접근 가능",
+     "evidence": [
+      {
+       "description": "데이터셋 저장소 메타데이터",
+       "url": "https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME",
+       "revision": "06a1a070a71905521aa6cc0b8b43011a99ffba8f",
+       "retrieved_at": "2026-12-31T22:21:09+00:00",
+       "data": {
+        "gated": false,
+        "license": "apache-2.0",
+        "downloads": 0
+       }
+      },
+      {
+       "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+       "url": "https://datasets-server.huggingface.co/size?dataset=worv-ai/WoRV-0-RoboMME",
+       "revision": "06a1a070a71905521aa6cc0b8b43011a99ffba8f",
+       "retrieved_at": null,
+       "data": {
+        "num_rows": 15939,
+        "num_bytes_memory": 189596219,
+        "num_bytes_parquet_files": 32764694,
+        "partial": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.48731",
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "url": "https://huggingface.co/papers/2612.48731",
+   "published": "2026-12-30T00:00:00.000Z",
+   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.",
+   "authors": [
+    "Hongcheng Gao",
+    "Zelin Zheng",
+    "Alex Zhou",
+    "Jay Zhu",
+    "Shijia Ge",
+    "Yazhe Wang",
+    "Xiping Li",
+    "Jianshu Zeng",
+    "Di Wu",
+    "Lingyu He",
+    "Sihang Wu",
+    "Xiao He"
+   ],
+   "signals": {
+    "upvotes": 14.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [],
+   "score": 13.624,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.47240",
+   "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+   "url": "https://huggingface.co/papers/2612.47240",
+   "published": "2026-12-29T00:00:00.000Z",
+   "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters, while reducing output length by 44%. To improve inference efficiency, we apply last-loop KV caching, which keeps attention KV memory at its one-loop size, and self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding using the same checkpoint. We release Dory2.0 weights in BF16, NVFP4, and GGUF formats.",
+   "authors": [
+    "Faisal Ladhak",
+    "Shantanu Acharya",
+    "Adi Renduchintala",
+    "Brian Chmiel",
+    "Santiago Akle Serano",
+    "Simeng Sun",
+    "Krishna C Puvvada",
+    "Boris Ginsburg"
+   ],
+   "signals": {
+    "upvotes": 10.0,
+    "comments": 2.0
+   },
+   "artifacts": {
+    "models": [
+     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+     "Me-Daniel/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+     "Appllee/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+     "Xylolabs/Nemotron-Labs-Dory2.0-4B-GGUF"
+    ],
+    "datasets": []
+   },
+   "tags": [
+    "looped language model",
+    "Gated DeltaProduct",
+    "attention layers",
+    "shared recurrent block",
+    "adaptive-delta update",
+    "loop conditioning",
+    "depth distillation",
+    "last-loop KV caching"
+   ],
+   "score": 13.125,
+   "claims": [
+    {
+     "kind": "hf_model_params",
+     "statement": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF는 4B 파라미터 모델",
+     "params": {
+      "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "value": "4B",
+      "scope": "total"
+     },
+     "quote": "t Teaches Itself. We present Dory2.0, a 4B-parameter looped language mod",
+     "id": "96bda8117907"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF는 4B 파라미터 모델",
+      "params": {
+       "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+       "value": "4B",
+       "scope": "total"
+      },
+      "quote": "t Teaches Itself. We present Dory2.0, a 4B-parameter looped language mod",
+      "id": "96bda8117907"
+     },
+     "verdict": "unverifiable",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "가중치 메타데이터와 지원되는 config가 모두 없음",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.47620",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "url": "https://huggingface.co/papers/2612.47620",
+   "published": "2026-12-30T00:00:00.000Z",
+   "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.",
+   "authors": [
+    "The LYNIC Project Team"
+   ],
+   "signals": {
+    "upvotes": 65.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "medical world model",
+    "self-supervised learning",
+    "unified representation space",
+    "event embeddings",
+    "patient representation",
+    "frozen representations",
+    "transferable patient representations",
+    "clinical prediction"
+   ],
+   "score": 13.087,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.47191",
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "url": "https://huggingface.co/papers/2612.47191",
+   "published": "2026-12-29T00:00:00.000Z",
+   "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
+   "authors": [
+    "Yawen Luo",
+    "Nanxuan Zhao",
+    "Ziwen Chen",
+    "Difan Liu",
+    "Haitian Zheng",
+    "Krishna Kumar Singh",
+    "Yiran Xu",
+    "Tianfan Xue"
+   ],
+   "signals": {
+    "upvotes": 37.0,
+    "comments": 2.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": [
+     "yawenluo/PreciseGen360K"
+    ]
+   },
+   "tags": [],
+   "score": 12.605,
+   "claims": [
+    {
+     "kind": "hf_dataset",
+     "statement": "공개 데이터셋 yawenluo/PreciseGen360K가 실제로 존재하고 접근 가능",
+     "params": {
+      "repo": "yawenluo/PreciseGen360K"
+     },
+     "quote": null,
+     "id": "f71003366f5a"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_dataset",
+      "statement": "공개 데이터셋 yawenluo/PreciseGen360K가 실제로 존재하고 접근 가능",
+      "params": {
+       "repo": "yawenluo/PreciseGen360K"
+      },
+      "quote": null,
+      "id": "f71003366f5a"
+     },
+     "verdict": "verified",
+     "tier": "source",
+     "method": "hf_dataset",
+     "summary": "데이터셋이 실제로 존재하고 접근 가능",
+     "evidence": [
+      {
+       "description": "데이터셋 저장소 메타데이터",
+       "url": "https://huggingface.co/datasets/yawenluo/PreciseGen360K",
+       "revision": "e24cb3a15048f305a2375d09bf3413dcbc477407",
+       "retrieved_at": "2026-12-31T22:21:10+00:00",
+       "data": {
+        "gated": false,
+        "license": "apache-2.0",
+        "downloads": 68
+       }
+      },
+      {
+       "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+       "url": "https://datasets-server.huggingface.co/size?dataset=yawenluo/PreciseGen360K",
+       "revision": "e24cb3a15048f305a2375d09bf3413dcbc477407",
+       "retrieved_at": null,
+       "data": {
+        "num_rows": 0,
+        "num_bytes_memory": 0,
+        "num_bytes_parquet_files": 0,
+        "partial": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.44628",
+   "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.44628",
+   "published": "2026-12-28T00:00:00.000Z",
+   "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0times faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+   "authors": [
+    "Jianlei Chang",
+    "Weiyu Guo",
+    "Xiangyu Xu"
+   ],
+   "signals": {
+    "upvotes": 10.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "robot-use agents",
+    "vision-language models",
+    "robotic manipulation",
+    "closed-loop interactions",
+    "online reinforcement learning",
+    "group relative policy optimization",
+    "binary terminal rewards",
+    "rollout groups"
+   ],
+   "score": 12.004,
+   "claims": [
+    {
+     "kind": "benchmark_score",
+     "statement": "LIBERO에서 86.79%",
+     "params": {
+      "benchmark": "LIBERO",
+      "value": 86.79
+     },
+     "quote": "es success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LI",
+     "id": "703ad72c456c"
+    },
+    {
+     "kind": "benchmark_score",
+     "statement": "LIBERO에서 92%",
+     "params": {
+      "benchmark": "LIBERO",
+      "value": 92.0
+     },
+     "quote": "ge points, respectively, while reaching 92% on LIBERO 5.0times faster. We",
+     "id": "a24407e55db2"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "benchmark_score",
+      "statement": "LIBERO에서 86.79%",
+      "params": {
+       "benchmark": "LIBERO",
+       "value": 86.79
+      },
+      "quote": "es success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LI",
+      "id": "703ad72c456c"
+     },
+     "verdict": "unverifiable",
+     "tier": "reported",
+     "method": "none",
+     "summary": "'benchmark_score' 종류의 검증기가 없음 — 자기보고 수치로 취급",
+     "evidence": []
+    },
+    {
+     "claim": {
+      "kind": "benchmark_score",
+      "statement": "LIBERO에서 92%",
+      "params": {
+       "benchmark": "LIBERO",
+       "value": 92.0
+      },
+      "quote": "ge points, respectively, while reaching 92% on LIBERO 5.0times faster. We",
+      "id": "a24407e55db2"
+     },
+     "verdict": "unverifiable",
+     "tier": "reported",
+     "method": "none",
+     "summary": "'benchmark_score' 종류의 검증기가 없음 — 자기보고 수치로 취급",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.46430",
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "url": "https://huggingface.co/papers/2612.46430",
+   "published": "2026-12-29T00:00:00.000Z",
+   "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages.",
+   "authors": [
+    "Kuang Wang",
+    "Yunxin Li",
+    "Zhaokai Sun",
+    "Zhenyu Liu",
+    "Yitian Rong",
+    "Longteng Zhao",
+    "Taihua Chen",
+    "Xuanyu Zhang",
+    "Yunrong Ma",
+    "Shuhan Zhang",
+    "Zhengjun Yue",
+    "Baotian Hu",
+    "Min Zhang",
+    "Haizhou Li"
+   ],
+   "signals": {
+    "upvotes": 26.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": [
+     "HIT-TMG/VisualFD-27k"
+    ]
+   },
+   "tags": [
+    "VisualFD",
+    "VisualFD-27k",
+    "VisualFD-Bench",
+    "multimodal assistants",
+    "full-duplex omni interaction",
+    "audio-visual full-duplex dialogue",
+    "streaming causal vision-speech rollout",
+    "visually grounded full-duplex interaction"
+   ],
+   "score": 11.8,
+   "claims": [
+    {
+     "kind": "benchmark_score",
+     "statement": "OVO-Bench에서 16.89%",
+     "params": {
+      "benchmark": "OVO-Bench",
+      "value": 16.89
+     },
+     "quote": "ur streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the ov",
+     "id": "6b9b9d399c16"
+    },
+    {
+     "kind": "hf_dataset",
+     "statement": "공개 데이터셋 HIT-TMG/VisualFD-27k가 실제로 존재하고 접근 가능",
+     "params": {
+      "repo": "HIT-TMG/VisualFD-27k"
+     },
+     "quote": null,
+     "id": "b791bd7828dc"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "benchmark_score",
+      "statement": "OVO-Bench에서 16.89%",
+      "params": {
+       "benchmark": "OVO-Bench",
+       "value": 16.89
+      },
+      "quote": "ur streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the ov",
+      "id": "6b9b9d399c16"
+     },
+     "verdict": "unverifiable",
+     "tier": "reported",
+     "method": "none",
+     "summary": "'benchmark_score' 종류의 검증기가 없음 — 자기보고 수치로 취급",
+     "evidence": []
+    },
+    {
+     "claim": {
+      "kind": "hf_dataset",
+      "statement": "공개 데이터셋 HIT-TMG/VisualFD-27k가 실제로 존재하고 접근 가능",
+      "params": {
+       "repo": "HIT-TMG/VisualFD-27k"
+      },
+      "quote": null,
+      "id": "b791bd7828dc"
+     },
+     "verdict": "verified",
+     "tier": "source",
+     "method": "hf_dataset",
+     "summary": "데이터셋이 실제로 존재하고 접근 가능",
+     "evidence": [
+      {
+       "description": "데이터셋 저장소 메타데이터",
+       "url": "https://huggingface.co/datasets/HIT-TMG/VisualFD-27k",
+       "revision": "0f97cd99da07865c60886716594c5da29dec2387",
+       "retrieved_at": "2026-12-31T22:21:10+00:00",
+       "data": {
+        "gated": false,
+        "license": null,
+        "downloads": 1696
+       }
+      },
+      {
+       "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+       "url": "https://datasets-server.huggingface.co/size?dataset=HIT-TMG/VisualFD-27k",
+       "revision": "0f97cd99da07865c60886716594c5da29dec2387",
+       "retrieved_at": null,
+       "data": {
+        "num_rows": 597705,
+        "num_bytes_memory": 3566161682,
+        "num_bytes_parquet_files": 1536699598,
+        "partial": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.45616",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "url": "https://huggingface.co/papers/2612.45616",
+   "published": "2026-12-28T00:00:00.000Z",
+   "summary": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent's own histories diverge from the logged ones. Across four settings, offline selection can fail under identifiable conditions. In one of three BoxingGym environments (peregrines), the LLM picked by our fixed-history variant (Qwen3 32B) incurs 1.7 times the error of the online pick (Phi-4) on 300 new tasks for this pair. In a constructed Dark Room task, an offline-picked Decision-Pretrained Transformer loses 0.51 more (0-1 scale) because it rarely explores the rare-goal region (7% of rare tasks). Fine-tuned LLMs on fault localization show a 0.24 gap across all six seeds, though below the corrected significance bar. By contrast, 15 off-the-shelf open LLMs and a bandit pool show no failure (gaps at most 0.03). Replaying an adaptive online check, successive halving at 10% of full online evaluation cost, avoids the fault-localization failure and picks a near-best agent.",
+   "authors": [
+    "Bahiskara Ananda Arryanto"
+   ],
+   "signals": {
+    "upvotes": 3.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "in-context learning",
+    "closed-loop evaluation",
+    "offline evaluation",
+    "fixed-history evaluation",
+    "closed-loop gap",
+    "missing evidence",
+    "misread evidence",
+    "Decision-Pretrained Transformer"
+   ],
+   "score": 10.981,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.47118",
+   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "url": "https://huggingface.co/papers/2612.47118",
+   "published": "2026-12-29T00:00:00.000Z",
+   "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
+   "authors": [
+    "Haowen Sun",
+    "Yiwei Zhang",
+    "Ruian Zeng",
+    "Yanran Zhang",
+    "Wenzhao Zheng",
+    "Jie Zhou",
+    "Yap-Peng Tan",
+    "Jiwen Lu"
+   ],
+   "signals": {
+    "upvotes": 6.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "multi-agent world models",
+    "panoramic video generation",
+    "perspective video generation",
+    "joint panoramic and perspective video generation",
+    "depth-guided scene alignment",
+    "sparse panorama",
+    "shared panoramic state",
+    "PanoExchange Attention"
+   ],
+   "score": 10.6,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "hf_papers",
+   "section": "paper",
+   "id": "arxiv:2612.36549",
+   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+   "url": "https://huggingface.co/papers/2612.36549",
+   "published": "2026-12-22T00:00:00.000Z",
+   "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips.",
+   "authors": [
+    "Alexander Weers",
+    "Daniel Rueckert",
+    "Martin J. Menten"
+   ],
+   "signals": {
+    "upvotes": 2.0,
+    "comments": 1.0
+   },
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "Reinforcement learning with verifiable rewards (RLVR)",
+    "large language models",
+    "reasoning capabilities",
+    "sequence-level rewards",
+    "credit assignment",
+    "process reward models",
+    "Monte Carlo sampling",
+    "prefix-level signal"
+   ],
+   "score": 10.405,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "arxiv",
+   "section": "paper",
+   "id": "arxiv:2612.47637",
+   "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+   "url": "https://arxiv.org/abs/2612.47637",
+   "published": "2026-12-30T03:05:32+00:00",
+   "summary": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates, causing silent supervision loss or truncated predicted spans. We introduce CanonSpan, a diagnostic protocol pairing raw and NFC-normalized texts with exactly remapped annotations while fixing the tokenizer, settings, and consumer. Paired tests reveal consumer-dependent failures despite identical token offsets, including in run_qa, spacy-transformers, and GLiNER. Normalizer interventions isolate normalization as a cause: replacing Qwen2.5-0.5B's normalizer eliminates all 1,646 alignment support flips, while NFC grafting into three unaffected tokenizers reproduces them with vocabulary and merges fixed. Keep-and-Close preserves labels and restores final grapheme boundaries, gaining 17-23 F1 over endpoint labeling in four affected Yoruba NER configurations, while canonical grounding adds 15-25 F1 over exact-string lookup whenever LLM outputs and source text differ in Unicode form across nine models from five families.",
+   "authors": [
+    "Haochen Shi",
+    "Lin Li",
+    "Jiahui Li",
+    "Xuan Luo"
+   ],
+   "signals": {},
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "cs.CL"
+   ],
+   "score": 4.0,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "arxiv",
+   "section": "paper",
+   "id": "arxiv:2612.47773",
+   "title": "Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection",
+   "url": "https://arxiv.org/abs/2612.47773",
+   "published": "2026-12-30T05:09:21+00:00",
+   "summary": "Supervised fine-tuning (SFT) improves large language model (LLM) perplexity, but can also degrade trustworthiness -- leading to the generation of untruthful, biased, or unsafe content during user interactions. These issues are often traced back to specific phrases or patterns in the training data. However, correcting them usually requires expensive retraining or new data collection. In this work, we propose a two-stage, compute-efficient repair of the post-SFT models that enhances trustworthiness while preserving the downstream performance. In the first stage, we identify the training samples responsible for failures on trustworthiness metrics like truthfulness, stereotypical bias, and machine ethics -- and select a small, diverse subset of these examples using a determinantal point process (DPP)-based regularization. In the second stage, we repair the model under the framework of proximal Bregman response function (PBRF) using a gradient ascent update, which enhances trustworthiness while preserving downstream task performance (perplexity). We evaluate our method on multiple LLMs of varying sizes and demonstrate up to 21% improvement in trustworthiness metrics with minimal impact ($\\leq 1$%) on perplexity. Our method provides a computationally efficient approach to enhance post-SFT models and offers a practical alternative to hours of retraining required for model repair. Our code is available at https://github.com/kyrs/tracing-llm-trust.",
+   "authors": [
+    "Kumar Shubham",
+    "Nishant Sharma",
+    "Karn Tiwari",
+    "Prathosh A. P"
+   ],
+   "signals": {},
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "score": 4.0,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "arxiv",
+   "section": "paper",
+   "id": "arxiv:2612.47781",
+   "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+   "url": "https://arxiv.org/abs/2612.47781",
+   "published": "2026-12-30T05:16:56+00:00",
+   "summary": "Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging. Models must understand spoken requests across diverse speakers, dialects, and acoustic conditions while adapting to different tool schemas, following context-dependent rules, and responding to execution feedback. We introduce T-Audio, an audio large language model that generates structured tool calls and natural language responses directly from speech and contextual information without intermediate transcription. T-Audio is fine-tuned from Qwen3-Omni-30B-A3B on 405k audio-text and text-only examples focused on Chinese-language voice interactions. Our training mixture combines opensource datasets, real-world user interactions, and synthetic examples derived from device specifications. To improve generalization, we vary tool schemas, construct paired examples in which changing a single rule alters the required action, and simulate multi-step interactions with execution feedback. Speech inputs include both original user recordings and synthesized speech across diverse acoustic conditions. On an internal benchmark of 12,062 spoken requests spanning smart homes, in-vehicle assistants, and mobile applications, T-Audio achieves 93.75% overall accuracy, outperforming the strongest commercial speech baseline by 5.25 percentage points, with particularly large gains on dialectal and multi-command requests. On public benchmarks, T-Audio ranks first among the evaluated open-weight models on five of 12 tool-use tasks and achieves the lowest character error rate (4.86%) on noisy Chinese speech. Compared with a cascaded ASR-LLM pipeline, T-Audio achieves similar throughput while reducing median time to first token by up to 44.6% and median end-to-end latency by up to 20.5% for concurrent tool-calling requests.",
+   "authors": [
+    "Yilin Chen",
+    "Mingan Lin",
+    "Xiaoyi Wang",
+    "Kaiquan Chen",
+    "Yue Ma",
+    "Moyang Qin",
+    "Jianyong Wang",
+    "Guannan Ma",
+    "Zili Huang",
+    "Jia Fu",
+    "Hailei Yan",
+    "Tianyu Qi",
+    "Wenze Zhang",
+    "Zeao Tu",
+    "Fan Yang",
+    "Lu Fan",
+    "Zenan Zhou",
+    "Xu Yang",
+    "Xiao Le",
+    "Youzheng Wu",
+    "Xiaodong He"
+   ],
+   "signals": {},
+   "artifacts": {
+    "models": [],
+    "datasets": []
+   },
+   "tags": [
+    "cs.CL"
+   ],
+   "score": 4.0,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "hf_models",
+   "section": "model",
+   "id": "hf-model:Agnes-AI/Agnes-3.1-Flash",
+   "title": "Agnes-AI/Agnes-3.1-Flash",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "published": "2026-12-31T09:49:16.000Z",
+   "summary": "pipeline: image-text-to-text; library: transformers",
+   "authors": [
+    "Agnes-AI"
+   ],
+   "signals": {
+    "likes": 165.0,
+    "trending": 159.0,
+    "downloads": 0.0
+   },
+   "artifacts": {
+    "models": [
+     "Agnes-AI/Agnes-3.1-Flash"
+    ],
+    "papers": []
+   },
+   "tags": [
+    "license:apache-2.0"
+   ],
+   "score": 7.347,
+   "claims": [
+    {
+     "kind": "hf_model_params",
+     "statement": "모델 카드 선언: 활성 파라미터 4.4B",
+     "params": {
+      "repo": "Agnes-AI/Agnes-3.1-Flash",
+      "value": "4.4B",
+      "scope": "active"
+     },
+     "quote": "guage model has **~42B parameters with ~4.4B activated per token**; the pa",
+     "id": "ed6810a0b4b3"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "모델 카드 선언: 활성 파라미터 4.4B",
+      "params": {
+       "repo": "Agnes-AI/Agnes-3.1-Flash",
+       "value": "4.4B",
+       "scope": "active"
+      },
+      "quote": "guage model has **~42B parameters with ~4.4B activated per token**; the pa",
+      "id": "ed6810a0b4b3"
+     },
+     "verdict": "refuted",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 4.4B vs 텐서 헤더 기반 활성 파라미터(전문가 256개 중 8개) 25.4B (오차 477.17%, 허용 10%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더 집계 파라미터 수",
+       "url": "https://huggingface.co/api/models/Agnes-AI/Agnes-3.1-Flash",
+       "revision": "1dee682a8f3fd044fe6fc58c4306cb39124db1e5",
+       "retrieved_at": "2026-12-31T22:21:10+00:00",
+       "data": {
+        "total": 63622313235,
+        "by_dtype": {
+         "BF16": 63622313200,
+         "I64": 35
+        }
+       }
+      },
+      {
+       "description": "safetensors 헤더의 텐서 shape로 센 파라미터 수 (가중치 본문 미다운로드)",
+       "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/tree/1dee682a8f3fd044fe6fc58c4306cb39124db1e5",
+       "revision": "1dee682a8f3fd044fe6fc58c4306cb39124db1e5",
+       "retrieved_at": null,
+       "data": {
+        "total": 63622313235,
+        "active": 25395426579,
+        "expert_params": 39460012032,
+        "embedding": 508559360,
+        "n_experts": 256,
+        "top_k": 8,
+        "shards": 37
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_models",
+   "section": "model",
+   "id": "hf-model:riverai-org/River-1-Base",
+   "title": "riverai-org/River-1-Base",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "published": "2026-12-31T02:52:44.000Z",
+   "summary": "pipeline: text-generation; library: transformers",
+   "authors": [
+    "riverai-org"
+   ],
+   "signals": {
+    "likes": 134.0,
+    "trending": 129.0,
+    "downloads": 0.0
+   },
+   "artifacts": {
+    "models": [
+     "riverai-org/River-1-Base"
+    ],
+    "papers": []
+   },
+   "tags": [
+    "license:other"
+   ],
+   "score": 7.14,
+   "claims": [],
+   "verifications": []
+  },
+  {
+   "source": "hf_models",
+   "section": "model",
+   "id": "hf-model:Agnes-AI/Agnes-3.1-Pro",
+   "title": "Agnes-AI/Agnes-3.1-Pro",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+   "published": "2026-12-31T09:50:00.000Z",
+   "summary": "pipeline: image-text-to-text; library: transformers",
+   "authors": [
+    "Agnes-AI"
+   ],
+   "signals": {
+    "likes": 95.0,
+    "trending": 95.0,
+    "downloads": 0.0
+   },
+   "artifacts": {
+    "models": [
+     "Agnes-AI/Agnes-3.1-Pro"
+    ],
+    "papers": []
+   },
+   "tags": [
+    "license:other"
+   ],
+   "score": 6.814,
+   "claims": [
+    {
+     "kind": "hf_model_params",
+     "statement": "모델 카드 선언: 활성 파라미터 8.3B",
+     "params": {
+      "repo": "Agnes-AI/Agnes-3.1-Pro",
+      "value": "8.3B",
+      "scope": "active"
+     },
+     "quote": "uage model has **~147B parameters with ~8.3B activated per token**, a 51B-",
+     "id": "09d0901709e0"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "모델 카드 선언: 활성 파라미터 8.3B",
+      "params": {
+       "repo": "Agnes-AI/Agnes-3.1-Pro",
+       "value": "8.3B",
+       "scope": "active"
+      },
+      "quote": "uage model has **~147B parameters with ~8.3B activated per token**, a 51B-",
+      "id": "09d0901709e0"
+     },
+     "verdict": "refuted",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 8.3B vs 텐서 헤더 기반 활성 파라미터(전문가 512개 중 10개) 60B (오차 622.36%, 허용 10%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더 집계 파라미터 수",
+       "url": "https://huggingface.co/api/models/Agnes-AI/Agnes-3.1-Pro",
+       "revision": "dee00f89ec797912d6edc350e737b75887aa23d1",
+       "retrieved_at": "2026-12-31T22:21:13+00:00",
+       "data": {
+        "total": 198131639251,
+        "by_dtype": {
+         "BF16": 198131639216,
+         "I64": 35
+        }
+       }
+      },
+      {
+       "description": "safetensors 헤더의 텐서 shape로 센 파라미터 수 (가중치 본문 미다운로드)",
+       "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/tree/dee00f89ec797912d6edc350e737b75887aa23d1",
+       "revision": "dee00f89ec797912d6edc350e737b75887aa23d1",
+       "retrieved_at": null,
+       "data": {
+        "total": 198131639251,
+        "active": 59955536851,
+        "expert_params": 140928614400,
+        "embedding": 635699200,
+        "n_experts": 512,
+        "top_k": 10,
+        "shards": 139
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_models",
+   "section": "model",
+   "id": "hf-model:XingChen-AGI/Xing4.1-Flash",
+   "title": "XingChen-AGI/Xing4.1-Flash",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+   "published": "2026-12-30T07:27:12.000Z",
+   "summary": "pipeline: text-generation; library: transformers",
+   "authors": [
+    "XingChen-AGI"
+   ],
+   "signals": {
+    "likes": 80.0,
+    "trending": 76.0,
+    "downloads": 399.0
+   },
+   "artifacts": {
+    "models": [
+     "XingChen-AGI/Xing4.1-Flash"
+    ],
+    "papers": [
+     "2611.22115"
+    ]
+   },
+   "tags": [
+    "license:apache-2.0"
+   ],
+   "score": 6.624,
+   "claims": [
+    {
+     "kind": "hf_model_params",
+     "statement": "모델 카드 선언: 활성 파라미터 17B",
+     "params": {
+      "repo": "XingChen-AGI/Xing4.1-Flash",
+      "value": "17B",
+      "scope": "active"
+     },
+     "quote": "amework**\n> - **285B total parameters / 17B activated parameters per toke",
+     "id": "e7b85964b731"
+    },
+    {
+     "kind": "hf_model_context",
+     "statement": "모델 카드 선언: 컨텍스트 길이 200K",
+     "params": {
+      "repo": "XingChen-AGI/Xing4.1-Flash",
+      "value": "200K"
+     },
+     "quote": ", configured with `max_turns=300` and a 200K context window; all scores are int",
+     "id": "452fc42d5f39"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "모델 카드 선언: 활성 파라미터 17B",
+      "params": {
+       "repo": "XingChen-AGI/Xing4.1-Flash",
+       "value": "17B",
+       "scope": "active"
+      },
+      "quote": "amework**\n> - **285B total parameters / 17B activated parameters per toke",
+      "id": "e7b85964b731"
+     },
+     "verdict": "verified",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 17B vs 텐서 헤더 기반 활성 파라미터(전문가 256개 중 8개) 17.7B (오차 4.34%, 허용 10%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더 집계 파라미터 수",
+       "url": "https://huggingface.co/api/models/XingChen-AGI/Xing4.1-Flash",
+       "revision": "f762f663668af3658ad83c40434322b1e126663b",
+       "retrieved_at": "2026-12-31T22:21:21+00:00",
+       "data": {
+        "total": 286106822656,
+        "by_dtype": {
+         "F32": 45115392,
+         "BF16": 286061707264
+        }
+       }
+      },
+      {
+       "description": "safetensors 헤더의 텐서 shape로 센 파라미터 수 (가중치 본문 미다운로드)",
+       "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/tree/f762f663668af3658ad83c40434322b1e126663b",
+       "revision": "f762f663668af3658ad83c40434322b1e126663b",
+       "retrieved_at": null,
+       "data": {
+        "total": 286106822656,
+        "active": 17738475520,
+        "expert_params": 277025390592,
+        "embedding": 536870912,
+        "n_experts": 256,
+        "top_k": 8,
+        "shards": 46
+       }
+      }
+     ]
+    },
+    {
+     "claim": {
+      "kind": "hf_model_context",
+      "statement": "모델 카드 선언: 컨텍스트 길이 200K",
+      "params": {
+       "repo": "XingChen-AGI/Xing4.1-Flash",
+       "value": "200K"
+      },
+      "quote": ", configured with `max_turns=300` and a 200K context window; all scores are int",
+      "id": "452fc42d5f39"
+     },
+     "verdict": "verified",
+     "tier": "source",
+     "method": "hf_model_context",
+     "summary": "주장 200K vs config 후보 ['1.05M'] — config가 더 긴 길이를 허용(주장은 하한으로 성립)",
+     "evidence": [
+      {
+       "description": "config.json의 위치 임베딩 길이와 RoPE 스케일링",
+       "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/f762f663668af3658ad83c40434322b1e126663b/config.json",
+       "revision": "f762f663668af3658ad83c40434322b1e126663b",
+       "retrieved_at": null,
+       "data": {
+        "candidates": [
+         1048576
+        ],
+        "rope_scaling": {
+         "beta_fast": 32,
+         "beta_slow": 1,
+         "factor": 32.0,
+         "mscale": 1.0,
+         "mscale_all_dim": 1.0,
+         "original_max_position_embeddings": 32768,
+         "type": "yarn"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_models",
+   "section": "model",
+   "id": "hf-model:inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+   "title": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+   "published": "2026-12-27T01:32:28.000Z",
+   "summary": "pipeline: image-text-to-text; library: transformers",
+   "authors": [
+    "inclusionAI"
+   ],
+   "signals": {
+    "likes": 75.0,
+    "trending": 66.0,
+    "downloads": 41716.0
+   },
+   "artifacts": {
+    "models": [
+     "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"
+    ],
+    "papers": [
+     "2612.38977"
+    ]
+   },
+   "tags": [
+    "license:apache-2.0"
+   ],
+   "score": 6.53,
+   "claims": [
+    {
+     "kind": "hf_model_params",
+     "statement": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1의 총 파라미터 수는 약 35B (이름 표기)",
+     "params": {
+      "repo": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "value": "35B",
+      "scope": "total"
+     },
+     "quote": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+     "id": "1a66a85354c2"
+    },
+    {
+     "kind": "hf_model_params",
+     "statement": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1의 활성 파라미터 수는 약 3B (이름 표기)",
+     "params": {
+      "repo": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "value": "3B",
+      "scope": "active"
+     },
+     "quote": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+     "id": "6933c9c44d56"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1의 총 파라미터 수는 약 35B (이름 표기)",
+      "params": {
+       "repo": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+       "value": "35B",
+       "scope": "total"
+      },
+      "quote": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "id": "1a66a85354c2"
+     },
+     "verdict": "refuted",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 35B vs safetensors 실측 56.8B (오차 62.35%, 허용 10%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더 집계 파라미터 수",
+       "url": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+       "revision": "9b5786bb4c5edfbf982b7cab5d3e2f7ae086ff9e",
+       "retrieved_at": "2026-12-31T22:21:24+00:00",
+       "data": {
+        "total": 56823261843,
+        "by_dtype": {
+         "BF16": 56823261808,
+         "I64": 35
+        }
+       }
+      }
+     ]
+    },
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1의 활성 파라미터 수는 약 3B (이름 표기)",
+      "params": {
+       "repo": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+       "value": "3B",
+       "scope": "active"
+      },
+      "quote": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "id": "6933c9c44d56"
+     },
+     "verdict": "refuted",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 3B vs 텐서 헤더 기반 활성 파라미터(전문가 256개 중 8개) 24.8B (오차 727.92%, 허용 17%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더 집계 파라미터 수",
+       "url": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+       "revision": "9b5786bb4c5edfbf982b7cab5d3e2f7ae086ff9e",
+       "retrieved_at": "2026-12-31T22:21:25+00:00",
+       "data": {
+        "total": 56823261843,
+        "by_dtype": {
+         "BF16": 56823261808,
+         "I64": 35
+        }
+       }
+      },
+      {
+       "description": "safetensors 헤더의 텐서 shape로 센 파라미터 수 (가중치 본문 미다운로드)",
+       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/tree/9b5786bb4c5edfbf982b7cab5d3e2f7ae086ff9e",
+       "revision": "9b5786bb4c5edfbf982b7cab5d3e2f7ae086ff9e",
+       "retrieved_at": null,
+       "data": {
+        "total": 56823261843,
+        "active": 24837499539,
+        "expert_params": 33017561088,
+        "embedding": 508559360,
+        "n_experts": 256,
+        "top_k": 8,
+        "shards": 26
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "hf_models",
+   "section": "model",
+   "id": "hf-model:InfronAI/Qwen4-35B-A3B-Cyber",
+   "title": "InfronAI/Qwen4-35B-A3B-Cyber",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber",
+   "published": "2026-12-28T05:45:59.000Z",
+   "summary": "pipeline: text-generation; library: peft",
+   "authors": [
+    "InfronAI"
+   ],
+   "signals": {
+    "likes": 131.0,
+    "trending": 94.0,
+    "downloads": 428.0
+   },
+   "artifacts": {
+    "models": [
+     "InfronAI/Qwen4-35B-A3B-Cyber"
+    ],
+    "papers": []
+   },
+   "tags": [
+    "license:apache-2.0"
+   ],
+   "score": 6.251,
+   "claims": [
+    {
+     "kind": "hf_model_params",
+     "statement": "InfronAI/Qwen4-35B-A3B-Cyber의 총 파라미터 수는 약 35B (이름 표기)",
+     "params": {
+      "repo": "InfronAI/Qwen4-35B-A3B-Cyber",
+      "value": "35B",
+      "scope": "total"
+     },
+     "quote": "InfronAI/Qwen4-35B-A3B-Cyber",
+     "id": "cbe05d69c5e3"
+    },
+    {
+     "kind": "hf_model_params",
+     "statement": "InfronAI/Qwen4-35B-A3B-Cyber의 활성 파라미터 수는 약 3B (이름 표기)",
+     "params": {
+      "repo": "InfronAI/Qwen4-35B-A3B-Cyber",
+      "value": "3B",
+      "scope": "active"
+     },
+     "quote": "InfronAI/Qwen4-35B-A3B-Cyber",
+     "id": "a7faf4f68f41"
+    }
+   ],
+   "verifications": [
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "InfronAI/Qwen4-35B-A3B-Cyber의 총 파라미터 수는 약 35B (이름 표기)",
+      "params": {
+       "repo": "InfronAI/Qwen4-35B-A3B-Cyber",
+       "value": "35B",
+       "scope": "total"
+      },
+      "quote": "InfronAI/Qwen4-35B-A3B-Cyber",
+      "id": "cbe05d69c5e3"
+     },
+     "verdict": "refuted",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 35B vs safetensors 헤더 집계 22.6M (오차 99.94%, 허용 10%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더의 텐서 shape로 센 파라미터 수 (가중치 본문 미다운로드)",
+       "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/tree/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6",
+       "revision": "aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6",
+       "retrieved_at": null,
+       "data": {
+        "total": 22609920,
+        "active": 22609920,
+        "expert_params": 0,
+        "embedding": 0,
+        "n_experts": null,
+        "top_k": null,
+        "shards": 1
+       }
+      }
+     ]
+    },
+    {
+     "claim": {
+      "kind": "hf_model_params",
+      "statement": "InfronAI/Qwen4-35B-A3B-Cyber의 활성 파라미터 수는 약 3B (이름 표기)",
+      "params": {
+       "repo": "InfronAI/Qwen4-35B-A3B-Cyber",
+       "value": "3B",
+       "scope": "active"
+      },
+      "quote": "InfronAI/Qwen4-35B-A3B-Cyber",
+      "id": "a7faf4f68f41"
+     },
+     "verdict": "refuted",
+     "tier": "source",
+     "method": "hf_model_params",
+     "summary": "주장 3B vs 텐서 헤더 기반 활성 파라미터(전문가 None개 중 None개) 22.6M (오차 99.25%, 허용 17%)",
+     "evidence": [
+      {
+       "description": "safetensors 헤더의 텐서 shape로 센 파라미터 수 (가중치 본문 미다운로드)",
+       "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/tree/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6",
+       "revision": "aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6",
+       "retrieved_at": null,
+       "data": {
+        "total": 22609920,
+        "active": 22609920,
+        "expert_params": 0,
+        "embedding": 0,
+        "n_experts": null,
+        "top_k": null,
+        "shards": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "file": "claims/algorithms/attention.yaml",
+   "title": "어텐션 계열 알고리즘의 정확성 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "FlashAttention의 블록 단위 온라인 소프트맥스는 근사가 아니라 정확한 어텐션이다 (arXiv:2205.14135)",
+     "params": {
+      "name": "online_softmax_attention",
+      "seq_len": 64,
+      "dim": 16,
+      "block": 8,
+      "causal": true
+     },
+     "quote": null,
+     "id": "b05de4ab5943"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:online_softmax_attention",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 5.55e-16), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'online_softmax_attention': FlashAttention식 블록 단위 온라인 소프트맥스가 정확한 어텐션과 같다.",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 5.551115123125783e-16
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/attention.yaml",
+   "title": "어텐션 계열 알고리즘의 정확성 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "로짓 규모가 커도(×8) 온라인 소프트맥스는 수치적으로 정확하다",
+     "params": {
+      "name": "online_softmax_attention",
+      "seq_len": 48,
+      "dim": 8,
+      "block": 16,
+      "causal": false,
+      "scale": 8.0
+     },
+     "quote": null,
+     "id": "303a6271f938"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:online_softmax_attention",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 7.11e-15), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'online_softmax_attention': FlashAttention식 블록 단위 온라인 소프트맥스가 정확한 어텐션과 같다.",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 7.105427357601002e-15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/attention.yaml",
+   "title": "어텐션 계열 알고리즘의 정확성 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "RoPE를 적용한 q·k 내적은 상대 위치에만 의존한다 (arXiv:2104.09864)",
+     "params": {
+      "name": "rope_relative_position",
+      "dim": 64,
+      "base": 10000.0
+     },
+     "quote": null,
+     "id": "e9b33271e89e"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:rope_relative_position",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 1.93e-12), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'rope_relative_position': RoPE 적용 후 q·k 내적은 절대 위치가 아니라 상대 위치(m-n)에만 의존한다.",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 1.9326762412674725e-12,
+       "m": 3413,
+       "n": 15,
+       "shift": 2337
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/attention.yaml",
+   "title": "어텐션 계열 알고리즘의 정확성 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "GQA는 KV 헤드를 복제한 MHA와 같은 출력을 낸다 (arXiv:2305.13245)",
+     "params": {
+      "name": "gqa_equals_repeated_mha",
+      "n_heads": 8,
+      "n_kv_heads": 2
+     },
+     "quote": null,
+     "id": "df95df6e432b"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:gqa_equals_repeated_mha",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 0.00e+00), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'gqa_equals_repeated_mha': GQA는 KV 헤드를 그룹 수만큼 복제한 MHA와 출력이 같다 (Ainslie et al. 2023).",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 0.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/attention.yaml",
+   "title": "어텐션 계열 알고리즘의 정확성 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "KV 캐시 증분 디코딩은 전체 재계산과 같은 결과를 낸다",
+     "params": {
+      "name": "kv_cache_incremental_decoding"
+     },
+     "quote": null,
+     "id": "d31255a693d1"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:kv_cache_incremental_decoding",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 8.88e-16), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'kv_cache_incremental_decoding': KV 캐시로 한 토큰씩 디코딩한 결과는 매번 전체 인과 어텐션을 다시 계산한 결과와 같다.",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 8.881784197001252e-16
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/attention.yaml",
+   "title": "어텐션 계열 알고리즘의 정확성 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "MLA의 가중치 흡수(W_UK를 쿼리 쪽으로 흡수)는 잠재 벡터를 복원해 계산한 어텐션 점수와 같다 (arXiv:2405.04434)",
+     "params": {
+      "name": "mla_weight_absorption",
+      "d_model": 64,
+      "d_latent": 16,
+      "n_heads": 4,
+      "head_dim": 16
+     },
+     "quote": null,
+     "id": "6e99d6da1ade"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:mla_weight_absorption",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 7.11e-15), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'mla_weight_absorption': MLA: 잠재 KV c만 캐시하고 W_UK를 쿼리에 흡수해도 어텐션 점수가 같다.",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 7.105427357601002e-15,
+       "kv_cache_ratio_vs_mha": 0.125
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/decoding_and_finetuning.yaml",
+   "title": "디코딩·미세조정 알고리즘 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "추측 디코딩의 거절 샘플링은 목표 모델 분포를 정확히 보존한다 (arXiv:2211.17192)",
+     "params": {
+      "name": "speculative_sampling_exact",
+      "vocab": 64,
+      "draft_quality": 0.3
+     },
+     "quote": null,
+     "id": "c50f29bdf05f"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:speculative_sampling_exact",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 6.94e-17), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'speculative_sampling_exact': 추측 디코딩의 거절 샘플링은 목표 모델 분포 p를 정확히 보존한다 (Leviathan et al. 2023).",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 6.938893903907228e-17,
+       "acceptance_rate": 0.6654123604465145
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/decoding_and_finetuning.yaml",
+   "title": "디코딩·미세조정 알고리즘 주장",
+   "source": null,
+   "item": null,
+   "expected": "refuted",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "(의도적 반례) 거절 시 잔차 분포 대신 목표 분포 p에서 다시 뽑아도 분포가 보존된다",
+     "params": {
+      "name": "speculative_resample_from_target",
+      "vocab": 64,
+      "draft_quality": 0.3
+     },
+     "quote": null,
+     "id": "5bef64434b75"
+    },
+    "verdict": "refuted",
+    "tier": "internal",
+    "method": "reproduction:speculative_resample_from_target",
+    "summary": "20회 시드 고정 시행에서 성질 불성립 (최대 오차 1.82e-02), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'speculative_resample_from_target': 거절 시 잔차 대신 목표 분포 p에서 다시 뽑는 변형이 p를 보존하는가 (보존하지 않음).",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 0.01823059653468065,
+       "acceptance_rate": 0.6252818396268611,
+       "failed_trial": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/algorithms/decoding_and_finetuning.yaml",
+   "title": "디코딩·미세조정 알고리즘 주장",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "algorithm",
+     "statement": "LoRA 병합 가중치는 어댑터 경로와 같은 출력을 내고 추가 파라미터는 r(d_in+d_out)개다 (arXiv:2106.09685)",
+     "params": {
+      "name": "lora_merge_equivalence",
+      "d_in": 128,
+      "d_out": 96,
+      "rank": 8,
+      "alpha": 16.0
+     },
+     "quote": null,
+     "id": "c323216ca4f1"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "reproduction:lora_merge_equivalence",
+    "summary": "20회 시드 고정 시행에서 성질 성립 (최대 오차 1.14e-13), 주장=성립",
+    "evidence": [
+     {
+      "description": "재현 'lora_merge_equivalence': LoRA 가중치 병합 W' = W + (α/r)·BA 는 어댑터 경로 출력과 같고, 추가 파라미터는 r·(d_in+d_out).",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "seed": 0,
+       "trials": 20,
+       "max_error": 1.1368683772161603e-13,
+       "extra_params": 1792
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/compute/training_compute.yaml",
+   "title": "대규모 훈련 연산량·메모리 산술 (재훈련 없이 공식으로 검증)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "training_flops",
+     "statement": "Llama 3 405B는 15.6T 토큰으로 3.8×10^25 FLOPs를 사용했다 (arXiv:2407.21783)",
+     "params": {
+      "params": "405B",
+      "tokens": "15.6T",
+      "flops": "3.8e25"
+     },
+     "quote": null,
+     "id": "fb06d62f426e"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "6ND",
+    "summary": "6·N·D = 6×405B(주장된 N)×15.6T = 3.79e+25 FLOPs vs 주장 3.8e+25 (오차 0.2%, 허용 20%)",
+    "evidence": [
+     {
+      "description": "6ND 계산",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "N": 405000000000.0,
+       "D": 15600000000000.0,
+       "6ND": 3.7908e+25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/compute/training_compute.yaml",
+   "title": "대규모 훈련 연산량·메모리 산술 (재훈련 없이 공식으로 검증)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "training_flops",
+     "statement": "Chinchilla 70B는 1.4T 토큰으로 Gopher와 같은 약 5.76×10^23 FLOPs 예산에서 훈련됐다 (arXiv:2203.15556)",
+     "params": {
+      "params": "70B",
+      "tokens": "1.4T",
+      "flops": "5.76e23"
+     },
+     "quote": null,
+     "id": "0970bc05e29d"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "6ND",
+    "summary": "6·N·D = 6×70B(주장된 N)×1.4T = 5.88e+23 FLOPs vs 주장 5.76e+23 (오차 2.0%, 허용 20%)",
+    "evidence": [
+     {
+      "description": "6ND 계산",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "N": 70000000000.0,
+       "D": 1400000000000.0,
+       "6ND": 5.88e+23
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/compute/training_compute.yaml",
+   "title": "대규모 훈련 연산량·메모리 산술 (재훈련 없이 공식으로 검증)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "kv_cache_bytes",
+     "statement": "Llama 2 70B(80층, KV 헤드 8, head_dim 128)의 4K 컨텍스트 fp16 KV 캐시는 시퀀스당 약 1.34GB",
+     "params": {
+      "layers": 80,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "seq_len": 4096,
+      "bytes_per_elem": 2,
+      "bytes": "1.34e9"
+     },
+     "quote": null,
+     "id": "95bb9d73aaa9"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "kv-cache-formula",
+    "summary": "2·80·8·128·4096·1·2 = 1.34BB vs 주장 1.34BB (오차 0.2%)",
+    "evidence": [
+     {
+      "description": "KV 캐시 공식",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "bytes": 1342177280.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/datasets/datasets.yaml",
+   "title": "공개 데이터셋 주장 (HF 데이터셋 뷰어가 실제 parquet에서 센 값과 대조)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_dataset",
+     "statement": "Alpaca 지시 데이터는 52K 예제",
+     "params": {
+      "repo": "tatsu-lab/alpaca",
+      "rows": "52K"
+     },
+     "quote": null,
+     "id": "741301bfe527"
+    },
+    "verdict": "verified",
+    "tier": "source",
+    "method": "hf_dataset",
+    "summary": "행 수 주장 52K vs 실제 52K (오차 0.00%)",
+    "evidence": [
+     {
+      "description": "데이터셋 저장소 메타데이터",
+      "url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+      "revision": "dce01c9b08f87459cf36a430d809084718273017",
+      "retrieved_at": "2026-12-31T22:21:27+00:00",
+      "data": {
+       "gated": false,
+       "license": "cc-by-nc-4.0",
+       "downloads": 168546
+      }
+     },
+     {
+      "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+      "url": "https://datasets-server.huggingface.co/size?dataset=tatsu-lab/alpaca",
+      "revision": "dce01c9b08f87459cf36a430d809084718273017",
+      "retrieved_at": null,
+      "data": {
+       "num_rows": 52002,
+       "num_bytes_memory": 46410243,
+       "num_bytes_parquet_files": 24246638,
+       "partial": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/datasets/datasets.yaml",
+   "title": "공개 데이터셋 주장 (HF 데이터셋 뷰어가 실제 parquet에서 센 값과 대조)",
+   "source": null,
+   "item": null,
+   "expected": "refuted",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_dataset",
+     "statement": "GSM8K는 8.5K 문제 (arXiv:2110.14168 초록) — 실제 공개본은 8,792개",
+     "params": {
+      "repo": "openai/gsm8k",
+      "config": "main",
+      "rows": "8.5K"
+     },
+     "quote": null,
+     "id": "53d69f40af61"
+    },
+    "verdict": "refuted",
+    "tier": "source",
+    "method": "hf_dataset",
+    "summary": "행 수 주장 8.5K vs 실제 8.79K (오차 3.44%)",
+    "evidence": [
+     {
+      "description": "데이터셋 저장소 메타데이터",
+      "url": "https://huggingface.co/datasets/openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "retrieved_at": "2026-12-31T22:21:28+00:00",
+      "data": {
+       "gated": false,
+       "license": [
+        "mit"
+       ],
+       "downloads": 2001492
+      }
+     },
+     {
+      "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+      "url": "https://datasets-server.huggingface.co/size?dataset=openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "retrieved_at": null,
+      "data": {
+       "num_rows": 8792,
+       "num_bytes_memory": 4709831,
+       "num_bytes_parquet_files": 2725633,
+       "partial": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/datasets/datasets.yaml",
+   "title": "공개 데이터셋 주장 (HF 데이터셋 뷰어가 실제 parquet에서 센 값과 대조)",
+   "source": null,
+   "item": null,
+   "expected": "inconclusive",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_dataset",
+     "statement": "FineWeb-Edu는 1.3T 토큰 (토큰은 직접 세지 않으므로 크기 일관성만 확인)",
+     "params": {
+      "repo": "HuggingFaceFW/fineweb-edu",
+      "config": "default",
+      "tokens": "1.3T"
+     },
+     "quote": null,
+     "id": "71c3c0e80321"
+    },
+    "verdict": "inconclusive",
+    "tier": "source",
+    "method": "hf_dataset",
+    "summary": "토큰 주장 1.3T, 데이터 7.61TB → 토큰당 5.85바이트 — 크기와 모순되지 않음(토큰은 직접 세지 않음)",
+    "evidence": [
+     {
+      "description": "데이터셋 저장소 메타데이터",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "retrieved_at": "2026-12-31T22:21:28+00:00",
+      "data": {
+       "gated": false,
+       "license": "odc-by",
+       "downloads": 948382
+      }
+     },
+     {
+      "description": "데이터셋 뷰어가 parquet에서 집계한 크기",
+      "url": "https://datasets-server.huggingface.co/size?dataset=HuggingFaceFW/fineweb-edu",
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "retrieved_at": null,
+      "data": {
+       "num_rows": 1525223056,
+       "num_bytes_memory": 7608309585742,
+       "num_bytes_parquet_files": 4522727684984,
+       "partial": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/optimization.yaml",
+   "title": "Adam 편향 보정과 기본 부등식",
+   "source": "https://arxiv.org/abs/1412.6980",
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_identity",
+     "statement": "Adam의 1차 모멘트 지수이동평균 가중치 합은 1 - β^t (편향 보정 항의 근거)",
+     "params": {
+      "lhs": "(1 - b) * Sum(b^i, (i, 0, t - 1))",
+      "rhs": "1 - b^t",
+      "variables": {
+       "b": "positive",
+       "t": [
+        "positive",
+        "integer"
+       ],
+       "i": "integer"
+      }
+     },
+     "quote": null,
+     "id": "f6f1e3f07003"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "sympy.simplify",
+    "summary": "기호적으로 lhs - rhs = 0 증명; 교차 확인으로 200개 표본에서 반례 없음",
+    "evidence": [
+     {
+      "description": "sympy 정리 결과 (lhs - rhs)",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "simplified": "0"
+      }
+     },
+     {
+      "description": "무작위 표본 검사",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "tested": 200,
+       "seed": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/optimization.yaml",
+   "title": "Adam 편향 보정과 기본 부등식",
+   "source": "https://arxiv.org/abs/1412.6980",
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_inequality",
+     "statement": "모든 양수 x에 대해 log(1 + x) ≤ x",
+     "params": {
+      "lhs": "log(1 + x)",
+      "op": "<=",
+      "rhs": "x",
+      "variables": {
+       "x": "positive"
+      }
+     },
+     "quote": null,
+     "id": "43b040096bb6"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "sympy.minimum",
+    "summary": "정의역 Interval.open(0, oo)에서 양변 차의 하한 0 ≥ 0; 교차 확인으로 200개 표본에서 반례 없음",
+    "evidence": [
+     {
+      "description": "sympy 관계식 정리",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "relation": "-x + log(x + 1) <= 0"
+      }
+     },
+     {
+      "description": "정의역 위 하한",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "gap": "x - log(x + 1)",
+       "infimum": "0"
+      }
+     },
+     {
+      "description": "무작위 표본 검사",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "tested": 200,
+       "seed": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/optimization.yaml",
+   "title": "Adam 편향 보정과 기본 부등식",
+   "source": "https://arxiv.org/abs/1412.6980",
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_inequality",
+     "statement": "모든 실수 x에 대해 e^x ≥ 1 + x",
+     "params": {
+      "lhs": "exp(x)",
+      "op": ">=",
+      "rhs": "1 + x",
+      "variables": {
+       "x": "real"
+      }
+     },
+     "quote": null,
+     "id": "ac531c7345e3"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "sympy.minimum",
+    "summary": "정의역 Reals에서 양변 차의 하한 0 ≥ 0; 교차 확인으로 200개 표본에서 반례 없음",
+    "evidence": [
+     {
+      "description": "sympy 관계식 정리",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "relation": "-x + exp(x) - 1 >= 0"
+      }
+     },
+     {
+      "description": "정의역 위 하한",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "gap": "-x + exp(x) - 1",
+       "infimum": "0"
+      }
+     },
+     {
+      "description": "무작위 표본 검사",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "tested": 200,
+       "seed": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/optimization.yaml",
+   "title": "Adam 편향 보정과 기본 부등식",
+   "source": "https://arxiv.org/abs/1412.6980",
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_value",
+     "statement": "교차 엔트로피 2 nats는 퍼플렉시티 약 7.389에 해당한다 (PPL = e^CE)",
+     "params": {
+      "expr": "exp(2)",
+      "value": 7.389056,
+      "rel_tol": "1e-6"
+     },
+     "quote": null,
+     "id": "af820893b3b4"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "sympy.N",
+    "summary": "계산값 7.38905609893 vs 주장 7.389056 (상대오차 1.34e-08)",
+    "evidence": [
+     {
+      "description": "50자리 정밀도 계산",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "actual": "7.3890560989306502272",
+       "rel_err": 1.3388807584343507e-08
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/softmax.yaml",
+   "title": "소프트맥스와 log-sum-exp의 수치 안정화 항등식",
+   "source": "https://arxiv.org/abs/2205.14135",
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_identity",
+     "statement": "소프트맥스는 모든 로짓에 같은 상수를 더해도 변하지 않는다 (안정화 트릭의 근거)",
+     "params": {
+      "lhs": "exp(x + c) / (exp(x + c) + exp(y + c))",
+      "rhs": "exp(x) / (exp(x) + exp(y))",
+      "variables": {
+       "x": "real",
+       "y": "real",
+       "c": "real"
+      }
+     },
+     "quote": null,
+     "id": "feda1659bda8"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "sympy.simplify",
+    "summary": "기호적으로 lhs - rhs = 0 증명; 교차 확인으로 200개 표본에서 반례 없음",
+    "evidence": [
+     {
+      "description": "sympy 정리 결과 (lhs - rhs)",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "simplified": "0"
+      }
+     },
+     {
+      "description": "무작위 표본 검사",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "tested": 200,
+       "seed": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/softmax.yaml",
+   "title": "소프트맥스와 log-sum-exp의 수치 안정화 항등식",
+   "source": "https://arxiv.org/abs/2205.14135",
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_identity",
+     "statement": "log-sum-exp는 임의의 상수 c로 이동해 계산해도 같다",
+     "params": {
+      "lhs": "log(exp(a) + exp(b))",
+      "rhs": "c + log(exp(a - c) + exp(b - c))",
+      "variables": {
+       "a": "real",
+       "b": "real",
+       "c": "real"
+      }
+     },
+     "quote": null,
+     "id": "6a3148540923"
+    },
+    "verdict": "verified",
+    "tier": "internal",
+    "method": "sympy.simplify",
+    "summary": "기호적으로 lhs - rhs = 0 증명; 교차 확인으로 200개 표본에서 반례 없음",
+    "evidence": [
+     {
+      "description": "sympy 정리 결과 (lhs - rhs)",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "simplified": "0"
+      }
+     },
+     {
+      "description": "무작위 표본 검사",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "tested": 200,
+       "seed": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/math/softmax.yaml",
+   "title": "소프트맥스와 log-sum-exp의 수치 안정화 항등식",
+   "source": "https://arxiv.org/abs/2205.14135",
+   "item": null,
+   "expected": "refuted",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "math_identity",
+     "statement": "(의도적 반례) 온도 T로 로짓을 나눠도 소프트맥스 확률은 변하지 않는다",
+     "params": {
+      "lhs": "exp(x / T) / (exp(x / T) + exp(y / T))",
+      "rhs": "exp(x) / (exp(x) + exp(y))",
+      "variables": {
+       "x": "real",
+       "y": "real",
+       "T": "positive"
+      }
+     },
+     "quote": null,
+     "id": "fb1db655b838"
+    },
+    "verdict": "refuted",
+    "tier": "internal",
+    "method": "numeric-counterexample",
+    "summary": "반례 발견: {'x': '6.88843703050096323181605839636', 'y': '5.15908805880604859339655376971', 'T': '0.333756309814927765167169582128'}",
+    "evidence": [
+     {
+      "description": "sympy 정리 결과 (lhs - rhs)",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "simplified": "exp(x/T)/(exp(x/T) + exp(y/T)) - exp(x)/(exp(x) + exp(y))"
+      }
+     },
+     {
+      "description": "수치 반례",
+      "url": null,
+      "revision": null,
+      "retrieved_at": null,
+      "data": {
+       "point": {
+        "x": "6.88843703050096323181605839636",
+        "y": "5.15908805880604859339655376971",
+        "T": "0.333756309814927765167169582128"
+       },
+       "seed": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_model_params",
+     "statement": "Qwen2.5-0.5B는 0.49B 파라미터",
+     "params": {
+      "repo": "Qwen/Qwen2.5-0.5B",
+      "value": "0.49B"
+     },
+     "quote": null,
+     "id": "c14c5f15529b"
+    },
+    "verdict": "verified",
+    "tier": "source",
+    "method": "hf_model_params",
+    "summary": "주장 490M vs safetensors 실측 494M (오차 0.82%, 허용 10%); 아키텍처 계산 494M와 실측 차이 0.00%",
+    "evidence": [
+     {
+      "description": "safetensors 헤더 집계 파라미터 수",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "retrieved_at": "2026-12-31T22:21:30+00:00",
+      "data": {
+       "total": 494032768,
+       "by_dtype": {
+        "BF16": 494032768
+       }
+      }
+     },
+     {
+      "description": "config.json 아키텍처로 독립 계산한 파라미터 수",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B/blob/060db6499f32faf8b98477b0a26969ef7d8b9987/config.json",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "retrieved_at": null,
+      "data": {
+       "total": 494032768,
+       "active": 494032768,
+       "non_embedding": 357898112
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_model_params",
+     "statement": "Mixtral 8x7B는 총 47B 파라미터 (arXiv:2401.04088)",
+     "params": {
+      "repo": "mistralai/Mixtral-8x7B-v0.1",
+      "value": "47B",
+      "scope": "total"
+     },
+     "quote": null,
+     "id": "43857573b14b"
+    },
+    "verdict": "verified",
+    "tier": "source",
+    "method": "hf_model_params",
+    "summary": "주장 47B vs safetensors 실측 46.7B (오차 0.63%, 허용 10%); 아키텍처 계산 46.7B와 실측 차이 0.00%",
+    "evidence": [
+     {
+      "description": "safetensors 헤더 집계 파라미터 수",
+      "url": "https://huggingface.co/api/models/mistralai/Mixtral-8x7B-v0.1",
+      "revision": "fc7ac94680e38d7348cfa806e51218e6273104b0",
+      "retrieved_at": "2026-12-31T22:21:30+00:00",
+      "data": {
+       "total": 46702792704,
+       "by_dtype": {
+        "BF16": 46702792704
+       }
+      }
+     },
+     {
+      "description": "config.json 아키텍처로 독립 계산한 파라미터 수",
+      "url": "https://huggingface.co/mistralai/Mixtral-8x7B-v0.1/blob/fc7ac94680e38d7348cfa806e51218e6273104b0/config.json",
+      "revision": "fc7ac94680e38d7348cfa806e51218e6273104b0",
+      "retrieved_at": null,
+      "data": {
+       "total": 46702792704,
+       "active": 12879925248,
+       "non_embedding": 46571720704
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_model_params",
+     "statement": "Mixtral 8x7B는 토큰당 13B 파라미터만 활성화한다 (arXiv:2401.04088)",
+     "params": {
+      "repo": "mistralai/Mixtral-8x7B-v0.1",
+      "value": "13B",
+      "scope": "active"
+     },
+     "quote": null,
+     "id": "bf4d12423bb3"
+    },
+    "verdict": "verified",
+    "tier": "source",
+    "method": "hf_model_params",
+    "summary": "주장 13B vs config 기반 활성 파라미터 12.9B (오차 0.92%, 허용 10%)",
+    "evidence": [
+     {
+      "description": "safetensors 헤더 집계 파라미터 수",
+      "url": "https://huggingface.co/api/models/mistralai/Mixtral-8x7B-v0.1",
+      "revision": "fc7ac94680e38d7348cfa806e51218e6273104b0",
+      "retrieved_at": "2026-12-31T22:21:31+00:00",
+      "data": {
+       "total": 46702792704,
+       "by_dtype": {
+        "BF16": 46702792704
+       }
+      }
+     },
+     {
+      "description": "config.json 아키텍처로 독립 계산한 파라미터 수",
+      "url": "https://huggingface.co/mistralai/Mixtral-8x7B-v0.1/blob/fc7ac94680e38d7348cfa806e51218e6273104b0/config.json",
+      "revision": "fc7ac94680e38d7348cfa806e51218e6273104b0",
+      "retrieved_at": null,
+      "data": {
+       "total": 46702792704,
+       "active": 12879925248,
+       "non_embedding": 46571720704
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_model_params",
+     "statement": "Qwen3-30B-A3B는 활성 파라미터 3B인 MoE",
+     "params": {
+      "repo": "Qwen/Qwen3-30B-A3B",
+      "value": "3B",
+      "scope": "active"
+     },
+     "quote": null,
+     "id": "ef31336900b7"
+    },
+    "verdict": "verified",
+    "tier": "source",
+    "method": "hf_model_params",
+    "summary": "주장 3B vs config 기반 활성 파라미터 3.35B (오차 11.77%, 허용 17%)",
+    "evidence": [
+     {
+      "description": "safetensors 헤더 집계 파라미터 수",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen3-30B-A3B",
+      "revision": "ad44e777bcd18fa416d9da3bd8f70d33ebb85d39",
+      "retrieved_at": "2026-12-31T22:21:31+00:00",
+      "data": {
+       "total": 30532122624,
+       "by_dtype": {
+        "BF16": 30532122624
+       }
+      }
+     },
+     {
+      "description": "config.json 아키텍처로 독립 계산한 파라미터 수",
+      "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B/blob/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39/config.json",
+      "revision": "ad44e777bcd18fa416d9da3bd8f70d33ebb85d39",
+      "retrieved_at": null,
+      "data": {
+       "total": 30532122624,
+       "active": 3353032704,
+       "non_embedding": 30220957696
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "refuted",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_model_params",
+     "statement": "Gemma 7B는 7B 파라미터 모델 — 실제 가중치는 8.54B로 이름 표기와 다르다",
+     "params": {
+      "repo": "google/gemma-7b",
+      "value": "7B"
+     },
+     "quote": null,
+     "id": "5c18dd762cac"
+    },
+    "verdict": "refuted",
+    "tier": "source",
+    "method": "hf_model_params",
+    "summary": "주장 7B vs safetensors 실측 8.54B (오차 21.97%, 허용 10%)",
+    "evidence": [
+     {
+      "description": "safetensors 헤더 집계 파라미터 수",
+      "url": "https://huggingface.co/api/models/google/gemma-7b",
+      "revision": "ff6768d9368919a1f025a54f9f5aa0ee591730bb",
+      "retrieved_at": "2026-12-31T22:21:31+00:00",
+      "data": {
+       "total": 8537680896,
+       "by_dtype": {
+        "BF16": 8537680896
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "verified",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_model_context",
+     "statement": "SmolLM3-3B는 64K 컨텍스트를 지원한다",
+     "params": {
+      "repo": "HuggingFaceTB/SmolLM3-3B",
+      "value": "64K"
+     },
+     "quote": null,
+     "id": "600f35a6c6bc"
+    },
+    "verdict": "verified",
+    "tier": "source",
+    "method": "hf_model_context",
+    "summary": "주장 64K vs config 후보 ['65.5K'] — 일치",
+    "evidence": [
+     {
+      "description": "config.json의 위치 임베딩 길이와 RoPE 스케일링",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/fcdab600285a1a9288ed2b08a38e2499bb9cca79/config.json",
+      "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+      "retrieved_at": null,
+      "data": {
+       "candidates": [
+        65536
+       ],
+       "rope_scaling": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "file": "claims/models/model_sizes.yaml",
+   "title": "공개 모델의 크기·컨텍스트·훈련 토큰 주장 (HF Hub 원본 대조)",
+   "source": null,
+   "item": null,
+   "expected": "attested",
+   "as_expected": true,
+   "verification": {
+    "claim": {
+     "kind": "hf_training_tokens",
+     "statement": "SmolLM3-3B는 11T 토큰으로 훈련됐다",
+     "params": {
+      "repo": "HuggingFaceTB/SmolLM3-3B",
+      "value": "11T"
+     },
+     "quote": null,
+     "id": "a1a156a7cf34"
+    },
+    "verdict": "attested",
+    "tier": "source",
+    "method": "hf_training_tokens",
+    "summary": "주장 11T vs 카드 선언 ['11.2T']",
+    "evidence": [
+     {
+      "description": "모델 카드에 선언된 훈련 토큰 수",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/fcdab600285a1a9288ed2b08a38e2499bb9cca79/README.md",
+      "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+      "retrieved_at": null,
+      "data": {
+       "declared": [
+        11200000000000.0
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
